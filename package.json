@@ -1,8 +1,12 @@
 {
   "name": "dsh-plugin-whitespace",
   "version": "1.6.1",
-  "private": true,
+  "private": false,
   "description": "Whitespace — a quiet minimal chat surface with local greetings, a sky-blue monsoon, a detailed nautilus, and an animated waterspout for DeepSeek Harness.",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
   "homepage": "https://github.com/nautilusmonsoon-spec/dsh-plugin-whitespace#readme",
   "repository": {
     "type": "git",

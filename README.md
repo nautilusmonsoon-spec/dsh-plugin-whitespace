@@ -90,7 +90,7 @@
 
 ## 使用
 
-本仓库是一个可直接加载的 DSH Desktop bundle 插件，无需构建步骤，也没有额外 npm 运行时依赖。将本目录作为本地插件加入桌面版 DSH 的配置并启用后即生效，无需配置。实际截图来自作者的 `desktop` 配置：新会话默认 Agent 预设为 **Claude Code**，这是宿主设置，不是本外观插件写入的配置。
+本仓库是一个可直接加载的 DSH Desktop bundle 插件，在 npm registry 上的包名为 [`dsh-plugin-whitespace`](https://www.npmjs.com/package/dsh-plugin-whitespace)。无需构建步骤，也没有额外 npm 运行时依赖。在 DSH Desktop 的 **Plugins → Add plugin** 中输入 `dsh-plugin-whitespace`，或把本目录作为本地插件加入配置并启用，即可生效，无需配置。实际截图来自作者的 `desktop` 配置：新会话默认 Agent 预设为 **Claude Code**，这是宿主设置，不是本外观插件写入的配置。
 
 - 新建对话：使用左侧栏顶部的原生「新会话」，即可看到当下本地时间的问候，并随机得到三幅动态画之一。
 - 想看另一种：再新建一个空白对话，或刷新当前空白页；已经显示的插画不会在页面中途自行更换。
