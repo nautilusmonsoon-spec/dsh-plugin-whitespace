@@ -1,6 +1,6 @@
 # 留白 · Whitespace
 
-[GitHub 仓库](https://github.com/nautilusmonsoon-spec/dsh-plugin-whitespace) · [MIT License](LICENSE)
+[GitHub 仓库](https://github.com/nautilusmonsoon-spec/dsh-plugin-whitespace) · [npm registry](https://www.npmjs.com/package/dsh-plugin-whitespace) · [MIT License](LICENSE)
 
 > A quiet, minimal chat-skin plugin for DeepSeek Harness Desktop: the native sidebar stays in place, the hero greets you from your local date and festivals, and three original CSS/SVG artworks—a sky-blue monsoon, a mathematical nautilus, and a waterspout—take turns at random.
 
@@ -88,9 +88,56 @@
 - **安静的对话记录。** 隐藏主区标题栏、右侧环境信息与输入框下方的速率／缓存统计；用户气泡的淡紫色改为中性灰。实际生成时，停止按钮仍是输入框右下角清晰的墨色圆钮。
 - **跟随主题。** 界面颜色只用宿主公开的 `--dsw-alias-*`、`--dsw-specific-*` 等主题令牌与 `color-mix()`；亮色与暗色由 DSH 自己切换。
 
-## 使用
+## 安装
 
-本仓库是一个可直接加载的 DSH Desktop bundle 插件，在 npm registry 上的包名为 [`dsh-plugin-whitespace`](https://www.npmjs.com/package/dsh-plugin-whitespace)。无需构建步骤，也没有额外 npm 运行时依赖。在 DSH Desktop 的 **Plugins → Add plugin** 中输入 `dsh-plugin-whitespace`，或把本目录作为本地插件加入配置并启用，即可生效，无需配置。实际截图来自作者的 `desktop` 配置：新会话默认 Agent 预设为 **Claude Code**，这是宿主设置，不是本外观插件写入的配置。
+留白是一个可直接加载的原生 DSH Desktop bundle，不需要构建，也没有第三方运行时依赖。推荐使用 DSH Desktop `0.3.0-rc.5`。以下三种方式任选其一，安装完成后无需额外配置。
+
+### 方式一：从 npm registry 安装（推荐）
+
+包名：**`dsh-plugin-whitespace`**，当前版本 `1.6.1`。
+
+1. 打开 DSH Desktop，在左侧栏点击 **Plugins**。
+2. 点击 **Add plugin**。
+3. 在输入框中填写：
+   ```text
+   dsh-plugin-whitespace
+   ```
+4. 等待识别出插件后点击 **Install**。安装完成后回到对话页，新建一个空白会话即可看到效果。
+
+也可以先在终端确认 registry 上可用的版本：
+
+```powershell
+npm view dsh-plugin-whitespace version
+# 1.6.1
+```
+
+> 如果安装面板选择了国内镜像，而镜像尚未同步最新版本，可以切换到官方 npm registry，或改用下面的 GitHub／本地安装方式。
+
+### 方式二：通过 GitHub 地址安装
+
+在 **Add plugin** 中填写完整仓库地址：
+
+```text
+https://github.com/nautilusmonsoon-spec/dsh-plugin-whitespace
+```
+
+DSH 会从该仓库读取 `package.json` 与 bundle 清单。仓库的 `main` 分支已包含与 npm `1.6.1` 相同的发布内容。
+
+### 方式三：克隆到本地后安装
+
+```powershell
+git clone https://github.com/nautilusmonsoon-spec/dsh-plugin-whitespace.git
+```
+
+然后在 **Add plugin** 中填写刚才克隆目录的**绝对路径**，例如：
+
+```text
+C:\Users\你的用户名\dsh-plugin-whitespace
+```
+
+这种方式不需要联网安装 npm 依赖，也适合修改外观后立即在 DSH 中查看效果；更新代码后在插件管理中重新加载或重启 DSH 即可。
+
+## 使用
 
 - 新建对话：使用左侧栏顶部的原生「新会话」，即可看到当下本地时间的问候，并随机得到三幅动态画之一。
 - 想看另一种：再新建一个空白对话，或刷新当前空白页；已经显示的插画不会在页面中途自行更换。
