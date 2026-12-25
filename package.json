@@ -1,0 +1,60 @@
+{
+  "name": "dsh-minimal-chat",
+  "version": "1.6.0",
+  "private": true,
+  "description": "Whitespace — a quiet minimal chat surface with local greetings, a sky-blue monsoon, a detailed nautilus, and an animated waterspout for DeepSeek Harness.",
+  "homepage": "https://github.com/nautilusmonsoon-spec/dsh-minimal-chat#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nautilusmonsoon-spec/dsh-minimal-chat.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nautilusmonsoon-spec/dsh-minimal-chat/issues"
+  },
+  "engines": {
+    "dsh": "0.3.0-rc.5"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "screenshots"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "cordis",
+    "plugin",
+    "theme",
+    "minimal",
+    "greeting",
+    "calendar",
+    "animation",
+    "svg"
+  ],
+  "license": "MIT"
+}

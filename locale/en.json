@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Whitespace · Minimal chat",
+    "description": "Keeps DSH's native left sidebar open and in place while the conversation opens up with a serif greeting, generous whitespace, and a soft monochrome composer. Each blank conversation picks one of three original animated drawings: a vast monsoon sweeping across the hero with traveling gusts and slanting sky-blue rain; Fafrotskies, with no cloud at all: a waterspout rises from the sea as twelve main helical streamlines and seven counter-curling fine lines wrap a gently swaying, top-wide funnel, four sky-blue currents race down its spirals, spray rises and ripple rings spread at the waterline, while tiny fish, leaves, pebbles, and a small ring stay only six to twenty-seven pixels across and drift around the vortex as its odd little rain; or a compact but enlarged mathematical nautilus medallion with three logarithmic whorls, 18 forward-bowing primary septa, 36 distinct fine striae, 11 middle-whorl ribs, and six inner ribs. Pure SVG and CSS, no frame loop, with composed stills for reduced motion. The local-date greeting is independent of the random illustration."
+  }
+}

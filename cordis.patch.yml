@@ -1,0 +1,4 @@
+# Whitespace — the package also ships a browser half through dsh.client.
+- insert:
+    - id: minimal-chat
+      name: 'dsh-minimal-chat'
