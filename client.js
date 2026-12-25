@@ -1,5 +1,5 @@
 /**
- * Whitespace — browser half of dsh-minimal-chat.
+ * Whitespace — browser half of dsh-plugin-whitespace.
  *
  * A presentation layer for DSH 0.3.0-rc.5, built on its public client seams:
  *   - a package-owned stylesheet that quiets the shipped chat surface while
@@ -12,7 +12,7 @@
  * access is involved; unloading the bundle removes every rule, timer, and mark.
  */
 window.__ModuleLoader__.load({
-  id: 'dsh-minimal-chat',
+  id: 'dsh-plugin-whitespace',
   factory(require) {
     const React = require('react')
     const h = React.createElement

@@ -102,7 +102,7 @@
 
 ## 兼容性
 
-当前版本 `1.6.0` 针对并已在 `DeepSeek Harness 0.3.0-rc.5`（Windows 桌面）实际验证。`engines.dsh` 固定为这个版本：样式会适配 DSH 随版本生成的 CSS Module 类名前缀，因此升级 DSH 后如出现选择器失效，需要按新版本的类名更新 `client.js` 中的样式。
+当前版本 `1.6.1`（包名 `dsh-plugin-whitespace`）针对并已在 `DeepSeek Harness 0.3.0-rc.5`（Windows 桌面）实际验证。`engines.dsh` 固定为这个版本：样式会适配 DSH 随版本生成的 CSS Module 类名前缀，因此升级 DSH 后如出现选择器失效，需要按新版本的类名更新 `client.js` 中的样式。
 
 问候历只依赖标准的 `Date` 与 `Intl.DateTimeFormat`，没有第三方日历库。若运行环境缺少中国农历数据，会安全退回到公历节日与时段问候。三幅动画只依赖内联 SVG 与 Chromium 支持的 CSS 动画、`color-mix()` 和 `prefers-reduced-motion`。
 
