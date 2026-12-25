@@ -1,6 +1,6 @@
 # 留白 · Whitespace
 
-[GitHub 仓库](https://github.com/nautilusmonsoon-spec/dsh-minimal-chat) · [MIT License](LICENSE)
+[GitHub 仓库](https://github.com/nautilusmonsoon-spec/dsh-plugin-whitespace) · [MIT License](LICENSE)
 
 > A quiet, minimal chat-skin plugin for DeepSeek Harness Desktop: the native sidebar stays in place, the hero greets you from your local date and festivals, and three original CSS/SVG artworks—a sky-blue monsoon, a mathematical nautilus, and a waterspout—take turns at random.
 
