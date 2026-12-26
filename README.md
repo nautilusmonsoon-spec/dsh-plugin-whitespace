@@ -90,11 +90,11 @@
 
 ## 安装
 
-留白是一个可直接加载的原生 DSH Desktop bundle，不需要构建，也没有第三方运行时依赖。推荐使用 DSH Desktop `0.3.0-rc.5`。以下三种方式任选其一，安装完成后无需额外配置。
+留白是一个可直接加载的原生 DSH Desktop bundle，不需要构建，也没有第三方运行时依赖。当前版本面向 DSH Desktop `0.4.0-rc.1`；仍在 `0.3.0-rc.5` 上的用户请继续使用 `1.6.1`。以下三种方式任选其一，安装完成后无需额外配置。
 
 ### 方式一：从 npm registry 安装（推荐）
 
-包名：**`dsh-plugin-whitespace`**，当前版本 `1.6.1`。
+包名：**`dsh-plugin-whitespace`**，当前版本 `1.7.0`。
 
 1. 打开 DSH Desktop，在左侧栏点击 **Plugins**。
 2. 点击 **Add plugin**。
@@ -108,7 +108,7 @@
 
 ```powershell
 npm view dsh-plugin-whitespace version
-# 1.6.1
+# 1.7.0
 ```
 
 > 如果安装面板选择了国内镜像，而镜像尚未同步最新版本，可以切换到官方 npm registry，或改用下面的 GitHub／本地安装方式。
@@ -121,7 +121,7 @@ npm view dsh-plugin-whitespace version
 https://github.com/nautilusmonsoon-spec/dsh-plugin-whitespace
 ```
 
-DSH 会从该仓库读取 `package.json` 与 bundle 清单。仓库的 `main` 分支已包含与 npm `1.6.1` 相同的发布内容。
+DSH 会从该仓库读取 `package.json` 与 bundle 清单。仓库的 `main` 分支已包含与 npm `1.7.0` 相同的发布内容。
 
 ### 方式三：克隆到本地后安装
 
@@ -149,7 +149,9 @@ C:\Users\你的用户名\dsh-plugin-whitespace
 
 ## 兼容性
 
-当前版本 `1.6.1`（包名 `dsh-plugin-whitespace`）针对并已在 `DeepSeek Harness 0.3.0-rc.5`（Windows 桌面）实际验证。`engines.dsh` 固定为这个版本：样式会适配 DSH 随版本生成的 CSS Module 类名前缀，因此升级 DSH 后如出现选择器失效，需要按新版本的类名更新 `client.js` 中的样式。
+当前版本 `1.7.0`（包名 `dsh-plugin-whitespace`）针对并已在 `DeepSeek Harness 0.4.0-rc.1`（Windows 桌面）实际验证。`engines.dsh` 为 `^0.4.0-rc.1`，DSH `0.3.x` 会拒绝安装这个版本；仍在 `0.3.0-rc.5` 的用户可继续使用 `dsh-plugin-whitespace@1.6.1`。
+
+样式会适配 DSH 随版本生成的 CSS Module 类名与宿主主题令牌：`1.7.0` 将思考强度标签从旧版 `triggerEffort` 适配为 0.4 的 `triggerCaption`；其余布局、输入框、气泡与文字令牌已在 `0.4.0-rc.1` 中重新核对。由于这些编译类名并非稳定的公开 API，后续 `0.4.x` 发布若再次改动它们，仍可能需要在 `client.js` 中按新版本更新选择器。若插件被宿主以版本不匹配禁用，应安装明确声明支持该 DSH 版本的新发布。
 
 问候历只依赖标准的 `Date` 与 `Intl.DateTimeFormat`，没有第三方日历库。若运行环境缺少中国农历数据，会安全退回到公历节日与时段问候。三幅动画只依赖内联 SVG 与 Chromium 支持的 CSS 动画、`color-mix()` 和 `prefers-reduced-motion`。
 

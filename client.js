@@ -1,7 +1,7 @@
 /**
  * Whitespace — browser half of dsh-plugin-whitespace.
  *
- * A presentation layer for DSH 0.3.0-rc.5, built on its public client seams:
+ * A presentation layer for DSH 0.4.0-rc.1, built on its public client seams:
  *   - a package-owned stylesheet that quiets the shipped chat surface while
  *     leaving the native left sidebar open, in flow, and fully usable;
  *   - a local-date greeting with an original mark in
@@ -665,8 +665,9 @@ html body ._9r0rkG_trigger {
   color: var(--dsw-alias-label-secondary);
   font-size: 13px;
 }
-html body ._9r0rkG_triggerEffort {
-  color: var(--dsw-alias-label-tertiary);
+/* DSH 0.4 renders the effort as triggerCaption and colors it with a more specific rule. */
+html body ._9r0rkG_triggerCaption {
+  color: var(--dsw-alias-label-tertiary) !important;
 }
 html body ._9r0rkG_badge {
   display: none !important;
